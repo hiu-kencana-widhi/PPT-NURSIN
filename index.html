@@ -1,0 +1,1342 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Seminar Hasil Tugas Akhir - Nursin Rumaday</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Gradients & Glow Effects -->
+  <div class="glow-bg">
+    <div class="glow-sphere glow-1"></div>
+    <div class="glow-sphere glow-2"></div>
+    <div class="glow-sphere glow-3"></div>
+  </div>
+
+  <!-- Progress Bar Container -->
+  <div class="progress-bar-container">
+    <div class="progress-bar" id="progressBar"></div>
+  </div>
+
+  <!-- Main Presentation Wrapper -->
+  <div class="presentation-container" id="presentationContainer">
+
+    <!-- SLIDE 1: COVER -->
+    <section class="slide active" id="slide-1" data-slide-index="1">
+      <div class="slide-content cover-slide">
+        <div class="logo-container animate-fade-in">
+          <img src="logo.png" alt="Logo IT Cendekia Mandiri" class="campus-logo">
+        </div>
+        <div class="cover-header">
+          <span class="badge badge-accent animate-slide-up">SEMINAR HASIL TUGAS AKHIR</span>
+          <h1 class="slide-title cover-title animate-slide-up">
+            ANALISIS GAP KETEPATAN WAKTU PENGIRIMAN SAYUR KUBIS MENGGUNAKAN METODE SERVQUAL DI PASAR SUKODONO, SIDOARJO
+          </h1>
+        </div>
+        
+        <div class="cover-meta-grid">
+          <div class="meta-card student-card animate-scale-up">
+            <span class="meta-label">Oleh Peneliti</span>
+            <span class="meta-value name">Nursin Rumaday</span>
+            <span class="meta-value nim">NIM. 2212013</span>
+          </div>
+          
+          <div class="meta-card advisor-card animate-scale-up">
+            <span class="meta-label">Dosen Pembimbing</span>
+            <span class="meta-value text-glow">Prof. Dr. Ir. Julianus Hutabarat, MSIE.</span>
+            <span class="meta-value text-glow">Salsa Fadilah Firdaus, A.Md., Pjk., S.Sos., M.Sos., C.PR., CICor.</span>
+          </div>
+        </div>
+
+        <div class="cover-footer animate-fade-in">
+          <p class="institution">PROGRAM STUDI TEKNIK LOGISTIK</p>
+          <p class="campus">INSTITUT TEKNOLOGI INSAN CENDEKIA MANDIRI</p>
+          <p class="location">SIDOARJO, 2026</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: LATAR BELAKANG -->
+    <section class="slide" id="slide-2" data-slide-index="2">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">02</div>
+          <h2 class="slide-title">Latar Belakang Masalah</h2>
+        </div>
+        
+        <div class="grid-3-cols">
+          <!-- Fakta Lapangan -->
+          <div class="card card-warning animate-child clickable-detail" data-title="Fakta di Lapangan: Observasi Awal">
+            <div class="card-icon">
+              <!-- SVG Truck Clock -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="1" y="3" width="15" height="13" rx="2" ry="2"></rect><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"></polygon><circle cx="5.5" cy="18.5" r="2.5"></circle><circle cx="18.5" cy="18.5" r="2.5"></circle><circle cx="12" cy="8" r="3"></circle><polyline points="12 6 12 8 13.5 9"></polyline></svg>
+            </div>
+            <h3>Fakta di Lapangan</h3>
+            <span class="sub-heading">Observasi Awal, Januari 2026</span>
+            <div class="stat-highlight">
+              <span class="stat-num">45-90</span>
+              <span class="stat-unit">Menit</span>
+            </div>
+            <p class="stat-desc">Rata-rata keterlambatan kedatangan armada dari jadwal logistik.</p>
+            <div class="divider"></div>
+            <div class="alert-box">
+              <strong>Kritis:</strong> Tiba &gt; 05.00 WIB menyebabkan <strong>7 dari 10 pedagang</strong> kehilangan momentum penjualan pagi hari.
+            </div>
+            <template class="detail-data">
+              <p><strong>Fakta di Lapangan (Januari 2026):</strong></p>
+              <p>Berdasarkan pengamatan langsung di Pasar Sukodono selama minggu pertama bulan Januari 2026, tercatat rata-rata keterlambatan kedatangan armada berkisar antara <strong>45 hingga 90 menit</strong> dari jadwal logistik yang dijanjikan.</p>
+              <p>Kondisi ini sangat berdampak buruk jika armada tiba di atas pukul 05.00 WIB. Sebanyak 7 dari 10 pedagang sayur kubis menyatakan kehilangan momentum penjualan pagi hari (puncak jam transaksi) karena harus menata ulang dagangan saat pembeli sudah mulai ramai masuk.</p>
+            </template>
+          </div>
+
+          <!-- Dampak Sayur Kubis -->
+          <div class="card card-danger animate-child clickable-detail" data-title="Dampak Keterlambatan Logistik">
+            <div class="card-icon">
+              <!-- SVG Perishable Cabbage Drop -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path><path d="M12 12c2 0 4-1.5 4-4s-2-4-4-4-4 1.5-4 4 2 4 4 4z"></path></svg>
+            </div>
+            <h3>Dampak Keterlambatan</h3>
+            <span class="sub-heading">Komoditas Mudah Rusak (Perishable)</span>
+            <ul class="bullet-list">
+              <li>
+                <strong>Penurunan Kualitas:</strong> Kesegaran fisik kubis menyusut cepat akibat paparan udara/panas selama keterlambatan.
+              </li>
+              <li>
+                <strong>Kerugian Ekonomi:</strong> Pedagang terpaksa menjual lebih murah atau mengalami penyusutan berat sayur.
+              </li>
+              <li>
+                <strong>Ketidakstabilan Harga:</strong> Pasokan terlambat memicu fluktuasi harga eceran harian di tingkat pasar tradisional.
+              </li>
+            </ul>
+            <template class="detail-data">
+              <p><strong>Dampak pada Sayur Kubis (Komoditas Perishable):</strong></p>
+              <ul>
+                <li><strong>Penurunan Kualitas Fisik:</strong> Sayur kubis yang terlambat terpapar suhu luar ruangan lebih lama selama transit. Sel-sel kubis menyusut, sehingga daunnya cepat layu dan penampilan visualnya tidak segar lagi.</li>
+                <li><strong>Kerugian Finansial Pedagang:</strong> Kubis yang tidak segar terpaksa dijual dengan diskon besar (murah) agar habis hari itu juga, atau pedagang menanggung kerugian langsung akibat penyusutan berat sayur karena dehidrasi kadar air.</li>
+                <li><strong>Fluktuasi Harga Pasar:</strong> Keterlambatan pasokan memicu kepanikan jangka pendek (panic buying) di pasar eceran tradisional, yang menyebabkan harga jual menjadi sangat tidak stabil.</li>
+              </ul>
+            </template>
+          </div>
+
+          <!-- Mengapa SERVQUAL -->
+          <div class="card card-accent animate-child clickable-detail" data-title="Mengapa Menggunakan SERVQUAL?">
+            <div class="card-icon">
+              <!-- SVG Shield/Check -->
+              <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path></svg>
+            </div>
+            <h3>Mengapa SERVQUAL?</h3>
+            <span class="sub-heading">Service Quality Gap Framework</span>
+            <p>Digunakan untuk mengukur <strong>kesenjangan (gap)</strong> antara ekspektasi (harapan ideal) dan persepsi (kenyataan yang diterima) pedagang pasar.</p>
+            <div class="focus-box">
+              <span class="focus-label">FOKUS UTAMA DIMENSI</span>
+              <div class="focus-badges">
+                <span class="f-badge">Reliability</span>
+                <span class="f-badge">Responsiveness</span>
+              </div>
+              <p class="focus-note">Kedua dimensi ini paling sensitif terhadap parameter waktu logistik.</p>
+            </div>
+            <template class="detail-data">
+              <p><strong>Kerangka Kerja SERVQUAL (Service Quality):</strong></p>
+              <p>Metode SERVQUAL (Parasuraman et al., 2020) sangat efektif untuk mengukur kesenjangan (gap) kualitas layanan logistik berdasarkan selisih antara nilai Persepsi dan Ekspektasi.</p>
+              <p>Penelitian ini memfokuskan analisis pada dimensi <strong>Reliability (Keandalan)</strong> dan <strong>Responsiveness (Ketanggapan)</strong> karena kedua dimensi ini secara langsung mencerminkan ketepatan waktu pengantaran barang dan kualitas komunikasi operasional penyedia jasa transportasi.</p>
+            </template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: RUMUSAN MASALAH & TUJUAN -->
+    <section class="slide" id="slide-3" data-slide-index="3">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">03</div>
+          <h2 class="slide-title">Rumusan Masalah & Tujuan Penelitian</h2>
+        </div>
+        
+        <div class="grid-2-cols flex-grow">
+          <!-- Rumusan Masalah -->
+          <div class="split-card left-glow animate-child">
+            <div class="split-card-header">
+              <span class="title-badge">PROBLEM STATEMENT</span>
+              <h3>Rumusan Masalah</h3>
+            </div>
+            <div class="issue-list">
+              <div class="issue-item">
+                <div class="issue-num">01</div>
+                <div class="issue-text">
+                  <p class="issue-q">Seberapa besar gap antara ekspektasi dan persepsi pedagang terhadap ketepatan waktu pengiriman sayur kubis berdasarkan dimensi SERVQUAL?</p>
+                </div>
+              </div>
+              <div class="issue-item">
+                <div class="issue-num">02</div>
+                <div class="issue-text">
+                  <p class="issue-q">Apa akar penyebab terjadinya gap negatif pada ketepatan waktu pengiriman sayur kubis?</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tujuan Penelitian -->
+          <div class="split-card right-glow animate-child">
+            <div class="split-card-header">
+              <span class="title-badge">RESEARCH OBJECTIVE</span>
+              <h3>Tujuan Penelitian</h3>
+            </div>
+            <div class="issue-list">
+              <div class="issue-item objective-item">
+                <div class="issue-num green">01</div>
+                <div class="issue-text">
+                  <p class="issue-q">Mengukur & menganalisis besarnya gap menggunakan 5 dimensi SERVQUAL secara komprehensif.</p>
+                </div>
+              </div>
+              <div class="issue-item objective-item">
+                <div class="issue-num green">02</div>
+                <div class="issue-text">
+                  <p class="issue-q">Menganalisis akar penyebab gap negatif dan memberikan rekomendasi taktis perbaikan sistem distribusi.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: TINJAUAN TEORI -->
+    <section class="slide" id="slide-4" data-slide-index="4">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">04</div>
+          <h2 class="slide-title">Landasan Teori</h2>
+        </div>
+
+        <div class="grid-3-cols flex-grow">
+          <!-- Perishable Logistics -->
+          <div class="glass-card animate-child clickable-detail" data-title="Logistik Pangan Perishable">
+            <div class="glass-card-header">
+              <span class="glass-card-index">01</span>
+              <h3>Logistik Pangan Perishable</h3>
+            </div>
+            <div class="glass-card-body">
+              <p>Sayur kubis merupakan komoditas yang <strong>mudah rusak</strong> dan memiliki <em>time sensitivity</em> tinggi.</p>
+              <div class="highlight-point">
+                <strong>Prinsip:</strong> Distribusi harus cepat & tepat waktu untuk menjaga kesegaran sel serta nilai jual produk.
+              </div>
+            </div>
+            <template class="detail-data">
+              <p><strong>Logistik Sayur Perishable (Mudah Rusak):</strong></p>
+              <p>Produk pertanian seperti sayur kubis terus melakukan proses fisiologis (respirasi dan transpirasi) pasca panen. Kecepatan pengiriman logistik menjadi faktor mutlak untuk menekan kerusakan sel tumbuhan.</p>
+              <p>Penundaan logistik akan mempercepat dehidrasi sel yang membuat kubis layu, menurunkan kandungan gizi, mengurangi bobot riil sayur, serta memotong umur simpan produk secara signifikan.</p>
+            </template>
+          </div>
+
+          <!-- OTD -->
+          <div class="glass-card animate-child clickable-detail" data-title="On-Time Delivery (OTD)">
+            <div class="glass-card-header">
+              <span class="glass-card-index">02</span>
+              <h3>Ketepatan Waktu (On-Time Delivery)</h3>
+            </div>
+            <div class="glass-card-body">
+              <p>Indikator kinerja utama (KPI) paling vital dalam seluruh aktivitas manajemen sistem logistik.</p>
+              <div class="highlight-point">
+                <strong>Makna:</strong> OTD mencerminkan keandalan <em>(reliability)</em> operasional penyedia jasa transportasi.
+              </div>
+            </div>
+            <template class="detail-data">
+              <p><strong>Keandalan On-Time Delivery (OTD):</strong></p>
+              <p>Ketepatan waktu pengiriman (OTD) merupakan persentase kesuksesan kedatangan kendaraan logistik tepat waktu sesuai jadwal yang disepakati.</p>
+              <p>OTD merupakan Key Performance Indicator (KPI) logistik yang paling penting karena variabilitas waktu kedatangan memaksa penerima barang menyediakan stok pengaman (safety stock) berlebih yang menambah biaya penanganan.</p>
+            </template>
+          </div>
+
+          <!-- SERVQUAL -->
+          <div class="glass-card animate-child clickable-detail" data-title="Metode SERVQUAL & Analisis Gap">
+            <div class="glass-card-header">
+              <span class="glass-card-index">03</span>
+              <h3>Metode SERVQUAL</h3>
+            </div>
+            <div class="glass-card-body">
+              <p>Mengukur kesenjangan antara harapan (Ekspektasi) & realitas yang dirasakan (Persepsi) pelanggan.</p>
+              <div class="formula-box">
+                <div class="formula-title">RUMUS GAP ANALYSIS</div>
+                <div class="formula-math">Gap = P &minus; E</div>
+                <div class="formula-note">Jika Gap &lt; 0 (Negatif) &rarr; Layanan belum memuaskan harapan pelanggan.</div>
+              </div>
+            </div>
+            <template class="detail-data">
+              <p><strong>Konsep Analisis Gap SERVQUAL:</strong></p>
+              <p>Kualitas layanan dihitung berdasarkan selisih skor persepsi (kenyataan) dan ekspektasi (harapan ideal):</p>
+              <p style="text-align:center; font-weight:bold; font-size:1.15rem; margin:10px 0;">Gap = Persepsi (P) - Ekspektasi (E)</p>
+              <p>Jika nilai gap negatif, ini membuktikan ada standar layanan yang belum terpenuhi. Rekomendasi perbaikan harus difokuskan untuk meminimalkan gap negatif ini menuju nilai nol atau positif.</p>
+            </template>
+          </div>
+        </div>
+
+        <!-- Dimensi Table Ringkas -->
+        <div class="glass-table-container animate-fade-in delay-2">
+          <table class="academic-table min-table">
+            <thead>
+              <tr>
+                <th>Dimensi SERVQUAL</th>
+                <th>Fokus Penelitian Ketepatan Waktu Pengiriman (Indikator Kuesioner)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="clickable-detail" data-title="Dimensi: Reliability (Keandalan)">
+                <td><strong>Reliability (Keandalan)</strong></td>
+                <td>
+                  <div style="display: flex; flex-direction: column; gap: 3px;">
+                    <div>• Konsistensi armada pengangkut tiba tepat waktu sesuai jadwal.</div>
+                    <div>• Keandalan pemasok dalam memenuhi janji waktu pengiriman.</div>
+                  </div>
+                  <template class="detail-data">
+                    <p><strong>Reliability (Keandalan):</strong> Mengukur keandalan dan konsistensi pemasok dalam memenuhi jadwal pengiriman.</p>
+                    <p>Hasil penelitian menunjukkan dimensi Reliability memiliki gap terbesar yaitu <strong>-1,60</strong> (Ekspektasi: 4,75, Persepsi: 3,15). Hal ini disebabkan armada sering terlambat tiba di pasar hingga 45-90 menit, sehingga pedagang kehilangan jam jual emas pagi hari.</p>
+                  </template>
+                </td>
+              </tr>
+              <tr class="clickable-detail" data-title="Dimensi: Responsiveness (Ketanggapan)">
+                <td><strong>Responsiveness (Ketanggapan)</strong></td>
+                <td>
+                  <div style="display: flex; flex-direction: column; gap: 3px;">
+                    <div>• Kecepatan pemberian informasi apabila terjadi keterlambatan pengiriman.</div>
+                    <div>• Ketanggapan pemasok/supir dalam mengatasi hambatan di jalur distribusi.</div>
+                  </div>
+                  <template class="detail-data">
+                    <p><strong>Responsiveness (Ketanggapan):</strong> Mengukur kesiapan dan kecepatan dalam merespon kebutuhan serta keluhan pelanggan.</p>
+                    <p>Dimensi ini memiliki gap terbesar kedua yaitu <strong>-1,55</strong> (Ekspektasi: 4,40, Persepsi: 2,85). Kesenjangan tinggi ini terutama disumbang oleh indikator kecepatan info keterlambatan (gap -1,70), di mana supir/pemasok hampir tidak pernah memberi kabar saat terlambat.</p>
+                  </template>
+                </td>
+              </tr>
+              <tr class="clickable-detail" data-title="Dimensi: Assurance (Jaminan)">
+                <td><strong>Assurance (Jaminan)</strong></td>
+                <td>
+                  <div style="display: flex; flex-direction: column; gap: 3px;">
+                    <div>• Keamanan dan keselamatan sayur kubis selama proses transportasi.</div>
+                    <div>• Pengetahuan supir/pengemudi mengenai rute tercepat menuju Pasar Sukodono.</div>
+                  </div>
+                  <template class="detail-data">
+                    <p><strong>Assurance (Jaminan):</strong> Mengukur jaminan keamanan produk dan kompetensi supir di jalan.</p>
+                    <p>Dimensi ini menghasilkan gap sebesar <strong>-0,70</strong> (Ekspektasi: 4,50, Persepsi: 3,80). Meskipun relatif kecil dibanding Reliability, pedagang mengeluhkan supir kurang menguasai rute alternatif ketika jalan utama Sukodono macet total.</p>
+                  </template>
+                </td>
+              </tr>
+              <tr class="clickable-detail" data-title="Dimensi: Empathy (Empati)">
+                <td><strong>Empathy (Empati)</strong></td>
+                <td>
+                  <div style="display: flex; flex-direction: column; gap: 3px;">
+                    <div>• Kemudahan komunikasi antara pedagang dan pemasok/penyedia jasa.</div>
+                    <div>• Pemahaman pemasok terhadap jam operasional puncak pedagang (05.00–09.00 WIB).</div>
+                  </div>
+                  <template class="detail-data">
+                    <p><strong>Empathy (Empati):</strong> Mengukur pemahaman pemasok terhadap kebutuhan khusus pedagang.</p>
+                    <p>Dimensi ini memiliki gap sebesar <strong>-0,85</strong> (Ekspektasi: 4,45, Persepsi: 3,60). Kesenjangan terbesar pada dimensi ini disumbang oleh kurangnya pemahaman supir terhadap jam operasional puncak pedagang (pukul 05.00-09.00 WIB) di mana transaksi sedang ramai-ramainya.</p>
+                  </template>
+                </td>
+              </tr>
+              <tr class="clickable-detail" data-title="Dimensi: Tangibles (Bukti Fisik)">
+                <td><strong>Tangibles (Bukti Fisik)</strong></td>
+                <td>
+                  <div style="display: flex; flex-direction: column; gap: 3px;">
+                    <div>• Kondisi kebersihan dan kelayakan armada pengangkut sayur kubis.</div>
+                    <div>• Penggunaan alat angkut yang mendukung proses bongkar muat cepat.</div>
+                  </div>
+                  <template class="detail-data">
+                    <p><strong>Tangibles (Bukti Fisik):</strong> Mengukur sarana fisik yang mendukung distribusi.</p>
+                    <p>Dimensi ini memiliki gap terkecil yaitu <strong>-0,35</strong> (Ekspektasi: 3,95, Persepsi: 3,60). Aspek fisik seperti kelaikan armada pikap dan ketersediaan alat bantu bongkar muat dinilai sudah cukup baik oleh pedagang.</p>
+                  </template>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: METODOLOGI PENELITIAN -->
+    <section class="slide" id="slide-5" data-slide-index="5">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">05</div>
+          <h2 class="slide-title">Metodologi Penelitian</h2>
+        </div>
+
+        <div class="grid-2-cols flex-grow">
+          <!-- Aspek Metodologi -->
+          <div class="card card-dark animate-child">
+            <h3>Aspek Metodologi Penelitian</h3>
+            <div class="table-container">
+              <table class="academic-table compact">
+                <tbody>
+                  <tr>
+                    <td><strong>Lokasi Penelitian</strong></td>
+                    <td>Pasar Sukodono, Sidoarjo (Fokus: Pedagang sayur kubis)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Waktu Penelitian</strong></td>
+                    <td>November 2025 – Februari 2026</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Populasi</strong></td>
+                    <td>10 pedagang sayur kubis di Pasar Sukodono</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Sampel</strong></td>
+                    <td>Sampling jenuh (sensus) – seluruh 10 pedagang dijadikan responden</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Variabel</strong></td>
+                    <td>Ekspektasi (Harapan) & Persepsi (Kenyataan yang diterima)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Instrumen</strong></td>
+                    <td>Kuesioner SERVQUAL (10 butir pernyataan, skala Likert 1-5)</td>
+                  </tr>
+                  <tr>
+                    <td><strong>Analisis Data</strong></td>
+                    <td>Gap Analysis (P-E) + Root Cause Analysis (RCA) + On-Time Delivery (OTD)</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- Prosedur Penelitian -->
+          <div class="card card-dark animate-child">
+            <h3>Prosedur Penelitian (Sistematika)</h3>
+            <div class="flowchart">
+              <div class="flow-step clickable-detail" data-title="Prosedur: Studi Pendahuluan">
+                <div class="flow-num">1</div>
+                <div class="flow-content">
+                  <h4>Studi Pendahuluan</h4>
+                  <p>Wawancara awal dengan pedagang dan identifikasi isu ketepatan waktu.</p>
+                  <template class="detail-data">
+                    <p><strong>Studi Pendahuluan:</strong> Peneliti melakukan wawancara awal dengan 3 pedagang sayur kubis kunci di Pasar Sukodono.</p>
+                    <p>Tujuannya adalah mengidentifikasi jam operasional standar pasar, jadwal janji kedatangan armada pemasok, serta keluhan awal terkait keterlambatan pengiriman.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="flow-arrow"></div>
+              <div class="flow-step clickable-detail" data-title="Prosedur: Observasi Terstruktur (OTD)">
+                <div class="flow-num">2</div>
+                <div class="flow-content">
+                  <h4>Observasi Terstruktur</h4>
+                  <p>Pemantauan langsung OTD pengiriman selama 10 hari (Pukul 02.00 - 06.00 WIB).</p>
+                  <template class="detail-data">
+                    <p><strong>Observasi Terstruktur:</strong> Peneliti hadir langsung di area bongkar muat Pasar Sukodono selama 10 hari pengiriman untuk memantau jam kedatangan aktual.</p>
+                    <p>Setiap kedatangan armada dicatat waktu tibanya, kemudian dicocokkan dengan jadwal janji untuk menghitung nilai On-Time Delivery (OTD) dengan toleransi keterlambatan maksimal 15 menit.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="flow-arrow"></div>
+              <div class="flow-step clickable-detail" data-title="Prosedur: Penyebaran Kuesioner SERVQUAL">
+                <div class="flow-num">3</div>
+                <div class="flow-content">
+                  <h4>Penyebaran Kuesioner</h4>
+                  <p>Penyebaran instrumen SERVQUAL disertai pendampingan langsung pedagang.</p>
+                  <template class="detail-data">
+                    <p><strong>Penyebaran Kuesioner:</strong> Kuesioner disebarkan kepada 10 responden (seluruh populasi pedagang sayur kubis di Pasar Sukodono) menggunakan teknik sensus jenuh (sampling jenuh).</p>
+                    <p>Pengisian didampingi langsung oleh peneliti pada pukul 09.00-10.00 WIB (jam santai pedagang) untuk memastikan validitas jawaban pada 10 butir indikator ekspektasi dan persepsi.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="flow-arrow"></div>
+              <div class="flow-step clickable-detail" data-title="Prosedur: Konfirmasi & Triangulasi Data">
+                <div class="flow-num">4</div>
+                <div class="flow-content">
+                  <h4>Konfirmasi & Triangulasi</h4>
+                  <p>Wawancara konfirmasi akar masalah & triangulasi data OTD vs Gap SERVQUAL.</p>
+                  <template class="detail-data">
+                    <p><strong>Konfirmasi & Triangulasi Data:</strong> Setelah data kuantitatif kuesioner dan observasi terkumpul, peneliti melakukan wawancara mendalam untuk mengonfirmasi faktor penyebab delay.</p>
+                    <p>Data selisih waktu OTD aktual dikomparasikan dengan nilai gap kuesioner dimensi Reliability dan Responsiveness untuk menarik kesimpulan akhir yang valid dan objektif.</p>
+                  </template>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 6: PEMBAHASAN – KARAKTERISTIK RESPONDEN & UJI INSTRUMEN -->
+    <section class="slide" id="slide-6" data-slide-index="6">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">06</div>
+          <h2 class="slide-title">Karakteristik Responden & Uji Instrumen</h2>
+        </div>
+
+        <div class="grid-2-cols flex-grow">
+          <!-- Karakteristik Responden -->
+          <div class="glass-card-flat animate-child">
+            <h3>Karakteristik Responden (10 Pedagang)</h3>
+            <div class="chars-grid">
+              <div class="char-item clickable-detail" data-title="Karakteristik Responden: Jenis Kelamin">
+                <div class="char-value-box">
+                  <span class="char-val">70%</span>
+                  <span class="char-lbl">Laki-laki</span>
+                </div>
+                <div class="char-progress"><div class="char-bar" style="width: 70%;"></div></div>
+                <p class="char-desc">Dominasi gender pedagang sayur kubis.</p>
+                <template class="detail-data">
+                  <p><strong>Demografi Jenis Kelamin:</strong> 7 dari 10 responden (70%) berjenis kelamin laki-laki, sedangkan 3 orang (30%) adalah perempuan.</p>
+                  <p>Hal ini disebabkan pekerjaan penanganan logistik kubis yang cukup berat (bongkar muat karung seberat 50-100 kg) serta jam kerja operasional dini hari yang menuntut fisik prima di lingkungan pasar tradisional.</p>
+                </template>
+              </div>
+
+              <div class="char-item clickable-detail" data-title="Karakteristik Responden: Usia">
+                <div class="char-value-box">
+                  <span class="char-val">50%</span>
+                  <span class="char-lbl">35-44 Tahun</span>
+                </div>
+                <div class="char-progress"><div class="char-bar" style="width: 50%;"></div></div>
+                <p class="char-desc">Usia produktif matang pengelola usaha.</p>
+                <template class="detail-data">
+                  <p><strong>Demografi Usia Responden:</strong> Sebanyak 5 responden (50%) berada di rentang usia 35-44 tahun, diikuti usia 25-34 tahun (20%), 45-54 tahun (20%), dan usia ≥55 tahun (10%).</p>
+                  <p>Hal ini menunjukkan bahwa usaha dagang sayur di Pasar Sukodono umumnya dikelola oleh individu pada usia produktif dan matang, yang memiliki kesiapan fisik dan mental dalam berbisnis.</p>
+                </template>
+              </div>
+
+              <div class="char-item clickable-detail" data-title="Karakteristik Responden: Pengalaman Berdagang">
+                <div class="char-value-box">
+                  <span class="char-val">60%</span>
+                  <span class="char-lbl">&gt; 10 Tahun</span>
+                </div>
+                <div class="char-progress"><div class="char-bar" style="width: 60%;"></div></div>
+                <p class="char-desc">Lama berdagang (berpengalaman tinggi).</p>
+                <template class="detail-data">
+                  <p><strong>Pengalaman Berdagang:</strong> Mayoritas responden (60%) telah berdagang sayur kubis selama lebih dari 10 tahun, disusul 5-10 tahun (30%), dan &lt;5 tahun (10%).</p>
+                  <p>Pengalaman yang tinggi membuat pedagang sangat memahami pola pasokan dan memiliki ekspektasi keandalan pengiriman yang matang berdasarkan pengamatan bertahun-tahun di lapangan.</p>
+                </template>
+              </div>
+
+              <div class="char-item clickable-detail" data-title="Karakteristik Responden: Frekuensi Pasokan">
+                <div class="char-value-box">
+                  <span class="char-val">50%</span>
+                  <span class="char-lbl">2 Hari Sekali</span>
+                </div>
+                <div class="char-progress"><div class="char-bar" style="width: 50%;"></div></div>
+                <p class="char-desc">Frekuensi pasokan kubis dari pemasok.</p>
+                <template class="detail-data">
+                  <p><strong>Frekuensi Pasokan Kubis:</strong> Sebanyak 50% pedagang menerima pengiriman sayur kubis setiap 2 hari sekali, 30% menerima 3 hari sekali, dan 20% menerima pasokan setiap hari.</p>
+                  <p>Pola ini sesuai dengan daya tahan kubis yang relatif tebal dan bisa disimpan selama 3-5 hari dalam suhu ruang pasar tanpa mengalami kerusakan parah.</p>
+                </template>
+              </div>
+
+              <div class="char-item clickable-detail" style="grid-column: span 2;" data-title="Karakteristik Responden: Volume per Kirim">
+                <div class="char-value-box">
+                  <span class="char-val">40%</span>
+                  <span class="char-lbl">50–150 kg</span>
+                </div>
+                <div class="char-progress"><div class="char-bar" style="width: 40%;"></div></div>
+                <p class="char-desc">Volume rata-rata per kirim terbanyak (masing-masing 40% untuk 50–100 kg dan 101–150 kg).</p>
+                <template class="detail-data">
+                  <p><strong>Volume Pengiriman:</strong> Sebanyak 40% pedagang membeli volume kubis antara 50-100 kg per pengiriman, 40% membeli 101-150 kg, dan 20% membeli &gt;150 kg.</p>
+                  <p>Volume pasokan yang konstan ini menunjukkan pedagang sangat bergantung pada jadwal kedatangan armada logistik untuk memenuhi permintaan pembeli eceran di pagi hari.</p>
+                </template>
+              </div>
+            </div>
+            <div class="char-conclusion">
+              <span class="icon">➔</span>
+              <p>Responden merupakan <strong>pedagang berpengalaman</strong>, sehingga memiliki <strong>ekspektasi layanan yang tinggi dan realistis</strong> terhadap keandalan pengiriman.</p>
+            </div>
+          </div>
+
+          <!-- Uji Validitas & Reliabilitas -->
+          <div class="glass-card-flat animate-child">
+            <h3>Uji Validitas & Reliabilitas Instrumen</h3>
+            
+            <div class="uji-box">
+              <div class="uji-card valid">
+                <div class="uji-status">VALID</div>
+                <h4>Uji Validitas</h4>
+                <p class="uji-param">Nilai r-tabel = <strong>0,632</strong> (N=10)</p>
+                <div class="uji-data">
+                  <div class="data-row">
+                    <span>r-hitung butir:</span>
+                    <strong>0,689 – 0,903</strong>
+                  </div>
+                </div>
+                <div class="uji-result-badge">r-hitung &gt; r-tabel</div>
+              </div>
+
+              <div class="uji-card reliable">
+                <div class="uji-status">RELIABEL</div>
+                <h4>Uji Reliabilitas</h4>
+                <p class="uji-param">Cronbach's Alpha Threshold = <strong>0,60</strong></p>
+                <div class="uji-data">
+                  <div class="data-row">
+                    <span>Cronbach's Alpha:</span>
+                    <strong>0,879 (Sangat Baik)</strong>
+                  </div>
+                </div>
+                <div class="uji-result-badge">Alpha &gt; 0,60</div>
+              </div>
+            </div>
+
+            <div class="uji-conclusion">
+              <div class="check-icon">&#10004;</div>
+              <p>Seluruh butir kuesioner dinyatakan <strong>Valid</strong> dan memiliki tingkat reliabilitas <strong>Sangat Tinggi</strong>, sehingga instrumen sangat layak digunakan untuk analisis gap SERVQUAL.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 7: PEMBAHASAN – EKSPEKTASI vs PERSEPSI -->
+    <section class="slide" id="slide-7" data-slide-index="7">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">07</div>
+          <h2 class="slide-title">Perbandingan Skor Ekspektasi vs Persepsi</h2>
+        </div>
+
+        <div class="table-container full-table animate-fade-in">
+          <table class="academic-table border-table">
+            <thead>
+              <tr>
+                <th style="width: 80px;">Kode</th>
+                <th>Indikator Kinerja Pengiriman Sayur Kubis</th>
+                <th style="width: 120px;">Ekspektasi (E)</th>
+                <th style="width: 120px;">Persepsi (P)</th>
+                <th style="width: 150px;">Skor Gap (P &minus; E)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="worst-gap">
+                <td>R1</td>
+                <td>Ketepatan waktu kedatangan armada</td>
+                <td>4.8</td>
+                <td>3.2</td>
+                <td>
+                  <span class="gap-badge val-red">-1.6</span>
+                  <div class="mini-gap-bar"><div class="bar-fill red" style="width: 80%;"></div></div>
+                </td>
+              </tr>
+              <tr class="worst-gap">
+                <td>R2</td>
+                <td>Pemenuhan janji waktu oleh pemasok</td>
+                <td>4.7</td>
+                <td>3.1</td>
+                <td>
+                  <span class="gap-badge val-red">-1.6</span>
+                  <div class="mini-gap-bar"><div class="bar-fill red" style="width: 80%;"></div></div>
+                </td>
+              </tr>
+              <tr class="worst-gap">
+                <td>RS1</td>
+                <td>Kecepatan informasi keterlambatan</td>
+                <td>4.5</td>
+                <td>2.8</td>
+                <td>
+                  <span class="gap-badge val-red-dark">-1.7</span>
+                  <div class="mini-gap-bar"><div class="bar-fill red" style="width: 85%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>RS2</td>
+                <td>Respon terhadap hambatan distribusi</td>
+                <td>4.3</td>
+                <td>2.9</td>
+                <td>
+                  <span class="gap-badge val-orange">-1.4</span>
+                  <div class="mini-gap-bar"><div class="bar-fill orange" style="width: 70%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>A1</td>
+                <td>Keamanan sayur kubis selama transportasi</td>
+                <td>4.6</td>
+                <td>4.0</td>
+                <td>
+                  <span class="gap-badge val-yellow">-0.6</span>
+                  <div class="mini-gap-bar"><div class="bar-fill yellow" style="width: 30%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>A2</td>
+                <td>Pengetahuan supir tentang rute tercepat</td>
+                <td>4.4</td>
+                <td>3.6</td>
+                <td>
+                  <span class="gap-badge val-yellow">-0.8</span>
+                  <div class="mini-gap-bar"><div class="bar-fill yellow" style="width: 40%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>E1</td>
+                <td>Kemudahan komunikasi</td>
+                <td>4.2</td>
+                <td>3.8</td>
+                <td>
+                  <span class="gap-badge val-yellow">-0.4</span>
+                  <div class="mini-gap-bar"><div class="bar-fill yellow" style="width: 20%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>E2</td>
+                <td>Pemahaman jam operasional pedagang</td>
+                <td>4.7</td>
+                <td>3.4</td>
+                <td>
+                  <span class="gap-badge val-orange">-1.3</span>
+                  <div class="mini-gap-bar"><div class="bar-fill orange" style="width: 65%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>T1</td>
+                <td>Kebersihan & kelayakan armada</td>
+                <td>3.9</td>
+                <td>3.5</td>
+                <td>
+                  <span class="gap-badge val-yellow">-0.4</span>
+                  <div class="mini-gap-bar"><div class="bar-fill yellow" style="width: 20%;"></div></div>
+                </td>
+              </tr>
+              <tr>
+                <td>T2</td>
+                <td>Alat angkut mendukung bongkar muat cepat</td>
+                <td>4.0</td>
+                <td>3.7</td>
+                <td>
+                  <span class="gap-badge val-yellow">-0.3</span>
+                  <div class="mini-gap-bar"><div class="bar-fill yellow" style="width: 15%;"></div></div>
+                </td>
+              </tr>
+              <tr class="table-total">
+                <td colspan="2"><strong>Rata-rata Keseluruhan Kinerja Pengiriman</strong></td>
+                <td><strong>4.41</strong></td>
+                <td><strong>3.40</strong></td>
+                <td>
+                  <span class="gap-badge val-total">-1.01</span>
+                  <div class="mini-gap-bar"><div class="bar-fill total" style="width: 50.5%;"></div></div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-note animate-fade-in">
+          <span class="alert-icon">&#9888;</span>
+          <p>Seluruh indikator (10/10) bernilai <strong>GAP NEGATIF</strong>. Hal ini membuktikan kinerja pengiriman saat ini <strong>belum memuaskan</strong> ekspektasi pedagang.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 8: PEMBAHASAN – GAP PER DIMENSI SERVQUAL -->
+    <section class="slide" id="slide-8" data-slide-index="8">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">08</div>
+          <h2 class="slide-title">Gap Per Dimensi & Prioritas Perbaikan</h2>
+        </div>
+
+        <div class="grid-2-cols flex-grow">
+          <!-- Custom Interactive Chart -->
+          <div class="glass-card-flat animate-child">
+            <h3>Grafik Perbandingan Dimensi SERVQUAL</h3>
+            <div class="chart-container">
+              <div class="chart-y-axis">
+                <span>5.0</span>
+                <span>4.0</span>
+                <span>3.0</span>
+                <span>2.0</span>
+                <span>1.0</span>
+                <span>0.0</span>
+              </div>
+              <div class="chart-bars-area">
+                <!-- Bar 1: Reliability -->
+                <div class="chart-bar-group">
+                  <div class="bar-pair">
+                    <div class="bar-e" style="height: 95%;" data-val="4.75"><span class="tooltip">Ekspektasi: 4.75</span></div>
+                    <div class="bar-p" style="height: 63%;" data-val="3.15"><span class="tooltip">Persepsi: 3.15</span></div>
+                  </div>
+                  <span class="bar-label">Reliability</span>
+                </div>
+                <!-- Bar 2: Responsiveness -->
+                <div class="chart-bar-group">
+                  <div class="bar-pair">
+                    <div class="bar-e" style="height: 88%;" data-val="4.40"><span class="tooltip">Ekspektasi: 4.40</span></div>
+                    <div class="bar-p" style="height: 57%;" data-val="2.85"><span class="tooltip">Persepsi: 2.85</span></div>
+                  </div>
+                  <span class="bar-label">Responsiveness</span>
+                </div>
+                <!-- Bar 3: Empathy -->
+                <div class="chart-bar-group">
+                  <div class="bar-pair">
+                    <div class="bar-e" style="height: 89%;" data-val="4.45"><span class="tooltip">Ekspektasi: 4.45</span></div>
+                    <div class="bar-p" style="height: 72%;" data-val="3.60"><span class="tooltip">Persepsi: 3.60</span></div>
+                  </div>
+                  <span class="bar-label">Empathy</span>
+                </div>
+                <!-- Bar 4: Assurance -->
+                <div class="chart-bar-group">
+                  <div class="bar-pair">
+                    <div class="bar-e" style="height: 90%;" data-val="4.50"><span class="tooltip">Ekspektasi: 4.50</span></div>
+                    <div class="bar-p" style="height: 76%;" data-val="3.80"><span class="tooltip">Persepsi: 3.80</span></div>
+                  </div>
+                  <span class="bar-label">Assurance</span>
+                </div>
+                <!-- Bar 5: Tangibles -->
+                <div class="chart-bar-group">
+                  <div class="bar-pair">
+                    <div class="bar-e" style="height: 79%;" data-val="3.95"><span class="tooltip">Ekspektasi: 3.95</span></div>
+                    <div class="bar-p" style="height: 72%;" data-val="3.60"><span class="tooltip">Persepsi: 3.60</span></div>
+                  </div>
+                  <span class="bar-label">Tangibles</span>
+                </div>
+              </div>
+            </div>
+            <div class="chart-legend">
+              <div class="legend-item"><span class="legend-color e-color"></span> Ekspektasi (E)</div>
+              <div class="legend-item"><span class="legend-color p-color"></span> Persepsi (P)</div>
+            </div>
+          </div>
+
+          <!-- Prioritas Perbaikan -->
+          <div class="glass-card-flat animate-child">
+            <h3>Analisis Gap Dimensi & Prioritas</h3>
+            <div class="priority-list">
+              <div class="priority-item p-1 clickable-detail" data-title="Prioritas 1: Reliability (Keandalan)">
+                <div class="priority-num">1</div>
+                <div class="priority-details">
+                  <h4>Reliability (Keandalan) <span class="gap-score">-1.60</span></h4>
+                  <p>Penyumbang ketidakpuasan terbesar. Keandalan kedatangan armada wajib diprioritaskan.</p>
+                  <template class="detail-data">
+                    <p><strong>Reliability (Keandalan) - Prioritas 1:</strong></p>
+                    <p>Dimensi ini memiliki gap terbesar (<strong>-1,60</strong>). Ketidakmampuan pemasok tiba tepat waktu merugikan pedagang secara langsung karena hilangnya puncak jam penjualan (05.00-09.00 WIB) di Pasar Sukodono.</p>
+                    <p><strong>Rekomendasi Utama:</strong> Pemasok harus menjadwalkan keberangkatan lebih awal (buffer time 45-60 menit) dan mengevaluasi disiplin pemuatan di tingkat kebun.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="priority-item p-2 clickable-detail" data-title="Prioritas 2: Responsiveness (Ketanggapan)">
+                <div class="priority-num">2</div>
+                <div class="priority-details">
+                  <h4>Responsiveness (Ketanggapan) <span class="gap-score">-1.55</span></h4>
+                  <p>Ketanggapan dalam memberikan info hambatan / delay logistik sangat rendah.</p>
+                  <template class="detail-data">
+                    <p><strong>Responsiveness (Ketanggapan) - Prioritas 2:</strong></p>
+                    <p>Dimensi ini memiliki gap terbesar kedua (<strong>-1,55</strong>). Masalah utamanya adalah tiadanya notifikasi ETA (estimasi waktu kedatangan) harian dan lambatnya kabar saat truk mengalami kendala.</p>
+                    <p><strong>Rekomendasi Utama:</strong> Menerapkan sistem pesan penyiaran otomatis (WhatsApp Broadcast) untuk mengabarkan keberangkatan armada dan info delay.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="priority-item p-3 clickable-detail" data-title="Prioritas 3: Empathy (Empati)">
+                <div class="priority-num">3</div>
+                <div class="priority-details">
+                  <h4>Empathy (Empati) <span class="gap-score">-0.85</span></h4>
+                  <p>Supir sering kurang memahami jam kritis bongkar muat pagi pedagang pasar.</p>
+                  <template class="detail-data">
+                    <p><strong>Empathy (Empati) - Prioritas 3:</strong></p>
+                    <p>Skor gap dimensi ini mencapai <strong>-0,85</strong>. Masalah utama terletak pada supir yang kurang memahami jam emas perdagangan kubis (pukul 05.00-09.00 WIB) di mana kubis harus sudah tertata rapi.</p>
+                    <p><strong>Rekomendasi Utama:</strong> Pembekalan serta pemantauan disiplin jam kerja supir agar lebih menghargai tenggat waktu kritis pedagang.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="priority-item p-4 clickable-detail" data-title="Prioritas 4: Assurance (Jaminan)">
+                <div class="priority-num">4</div>
+                <div class="priority-details">
+                  <h4>Assurance (Jaminan) <span class="gap-score">-0.70</span></h4>
+                  <p>Tingkat keamanan sayur di jalan dinilai cukup baik namun memiliki gap.</p>
+                  <template class="detail-data">
+                    <p><strong>Assurance (Jaminan) - Prioritas 4:</strong></p>
+                    <p>Skor gap dimensi ini adalah <strong>-0,70</strong>. Pedagang cukup puas dengan tingkat keamanan sayur kubis di bak pengangkut selama perjalanan, namun menyarankan supir lebih dibekali pengetahuan navigasi alternatif.</p>
+                    <p><strong>Rekomendasi Utama:</strong> Supir dibekali aplikasi GPS real-time (Waze/Google Maps) untuk memantau titik macet tol Sidoarjo secara langsung.</p>
+                  </template>
+                </div>
+              </div>
+              <div class="priority-item p-5 clickable-detail" data-title="Prioritas 5: Tangibles (Bukti Fisik)">
+                <div class="priority-num">5</div>
+                <div class="priority-details">
+                  <h4>Tangibles (Fisik) <span class="gap-score">-0.35</span></h4>
+                  <p>Paling mendekati harapan pedagang. Alat bantu bongkar muat & armada cukup memadai.</p>
+                  <template class="detail-data">
+                    <p><strong>Tangibles (Bukti Fisik) - Prioritas 5:</strong></p>
+                    <p>Memiliki gap terkecil (<strong>-0,35</strong>). Kondisi fisik bak mobil pikap dan tersedianya keranjang pemindahan di Pasar Sukodono dinilai sudah memadai.</p>
+                    <p><strong>Rekomendasi Utama:</strong> Peningkatan kebersihan alas bak mobil pikap agar kubis terhindar dari kotoran oli/mesin.</p>
+                  </template>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 9: PEMBAHASAN – VALIDASI DENGAN DATA OTD AKTUAL -->
+    <section class="slide" id="slide-9" data-slide-index="9">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">09</div>
+          <h2 class="slide-title">Validasi dengan Data OTD Aktual</h2>
+        </div>
+
+        <div class="grid-2-cols flex-grow">
+          <!-- Circular OTD Gauge -->
+          <div class="glass-card-flat flex-center-col animate-child">
+            <h3>Kinerja On-Time Delivery (OTD) Aktual</h3>
+            
+            <div class="otd-visual-container">
+              <!-- SVG Ring Gauge -->
+              <svg class="otd-ring" viewBox="0 0 100 100">
+                <circle class="ring-bg" cx="50" cy="50" r="40"></circle>
+                <circle class="ring-fg" cx="50" cy="50" r="40" style="stroke-dasharray: 251.2; stroke-dashoffset: 175.84;"></circle> <!-- 30% = 251.2 * (1 - 0.3) = 175.84 -->
+              </svg>
+              <div class="otd-text-center">
+                <span class="otd-pct">30%</span>
+                <span class="otd-lbl">Tepat Waktu</span>
+              </div>
+            </div>
+            
+            <div class="otd-summary-badges">
+              <div class="o-badge success">3x Tepat Waktu (&le;15 menit)</div>
+              <div class="o-badge danger">7x Terlambat (&gt;15 menit)</div>
+            </div>
+            <p class="otd-mean-text">Rata-rata Keterlambatan: <strong>47,8 Menit</strong> dari 10 Kali Pengiriman</p>
+          </div>
+
+          <!-- Distribusi Keterlambatan & Makna -->
+          <div class="glass-card-flat animate-child">
+            <h3>Distribusi Keterlambatan & Makna Logistik</h3>
+            
+            <div class="timeline-distribution">
+              <div class="timeline-bar-group">
+                <span class="t-label">Terlambat 5 &minus; 15 menit (On-Time Toleransi):</span>
+                <div class="t-progress-bar success"><div class="t-fill" style="width: 30%;">3 Kali</div></div>
+              </div>
+              <div class="timeline-bar-group">
+                <span class="t-label">Terlambat 40 &minus; 50 menit:</span>
+                <div class="t-progress-bar warning"><div class="t-fill" style="width: 30%;">3 Kali</div></div>
+              </div>
+              <div class="timeline-bar-group">
+                <span class="t-label">Terlambat 65 &minus; 85 menit:</span>
+                <div class="t-progress-bar danger"><div class="t-fill" style="width: 40%;">4 Kali</div></div>
+              </div>
+            </div>
+
+            <div class="logistics-meaning">
+              <div class="m-point">
+                <div class="m-icon">&#9888;</div>
+                <div class="m-text">
+                  <strong>70% Pengiriman Terlambat</strong> di atas batas toleransi operasional logistik pasar sayur.
+                </div>
+              </div>
+              <div class="m-point">
+                <div class="m-icon">&#128200;</div>
+                <div class="m-text">
+                  <strong>Validasi Langsung:</strong> Data OTD ini memvalidasi secara objektif kesenjangan tinggi (Gap -1,60) pada dimensi Reliability kuesioner.
+                </div>
+              </div>
+              <div class="m-point">
+                <div class="m-icon">&#128100;</div>
+                <div class="m-text">
+                  <strong>Kesimpulan Triangulasi:</strong> Persepsi negatif pedagang merupakan cerminan nyata dari fakta operasional pengiriman di lapangan.
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 10: PEMBAHASAN – ROOT CAUSE ANALYSIS -->
+    <section class="slide" id="slide-10" data-slide-index="10">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">10</div>
+          <h2 class="slide-title">Akar Penyebab Keterlambatan (Root Cause Analysis)</h2>
+        </div>
+
+        <!-- Fishbone Diagram SVG -->
+        <div class="fishbone-wrapper animate-fade-in">
+          <svg class="fishbone-svg" viewBox="0 0 1000 450" xmlns="http://www.w3.org/2000/svg">
+            <!-- Backbone -->
+            <line x1="50" y1="225" x2="850" y2="225" class="backbone-line" />
+            <polygon points="850,210 900,225 850,240" class="fish-head" />
+            <text x="865" y="295" class="fish-head-text">KETERLAMBATAN</text>
+            <text x="865" y="315" class="fish-head-text">SAYUR KUBIS</text>
+
+            <!-- Major Bone Top Left (Hambatan Komunikasi) -->
+            <line x1="250" y1="225" x2="150" y2="70" class="major-bone cat-com" />
+            <text x="110" y="60" class="bone-category-lbl text-com">HAMBATAN KOMUNIKASI (100%)</text>
+            <!-- Minor bones for Communication -->
+            <line x1="185" y1="125" x2="265" y2="125" class="minor-bone cat-com" />
+            <text x="270" y="130" class="minor-bone-text">Tidak ada info ETA / delay (100%)</text>
+            <line x1="215" y1="170" x2="295" y2="170" class="minor-bone cat-com" />
+            <text x="300" y="175" class="minor-bone-text">Kontak supir tidak aktif (50%)</text>
+
+            <!-- Major Bone Top Right (Hambatan Operasional) -->
+            <line x1="550" y1="225" x2="450" y2="70" class="major-bone cat-ops" />
+            <text x="410" y="60" class="bone-category-lbl text-ops">HAMBATAN OPERASIONAL</text>
+            <!-- Minor bones for Operational -->
+            <line x1="485" y1="125" x2="565" y2="125" class="minor-bone cat-ops" />
+            <text x="570" y="130" class="minor-bone-text">Keterlambatan muat supplier (80%)</text>
+            <line x1="515" y1="170" x2="595" y2="170" class="minor-bone cat-ops" />
+            <text x="600" y="175" class="minor-bone-text">Kerusakan armada (60%)</text>
+
+            <!-- Major Bone Bottom Left (Hambatan Eksternal) -->
+            <line x1="350" y1="225" x2="250" y2="380" class="major-bone cat-ext" />
+            <text x="210" y="400" class="bone-category-lbl text-ext">HAMBATAN EKSTERNAL</text>
+            <!-- Minor bones for External -->
+            <line x1="285" y1="325" x2="395" y2="325" class="minor-bone cat-ext" />
+            <text x="400" y="330" class="minor-bone-text">Kemacetan lalu lintas (90%)</text>
+            <line x1="315" y1="280" x2="395" y2="280" class="minor-bone cat-ext" />
+            <text x="400" y="285" class="minor-bone-text">Cuaca buruk / ekstrem (30%)</text>
+            
+            <!-- Major Bone Bottom Right (Hambatan Sumber Daya / Supir) -->
+            <line x1="650" y1="225" x2="550" y2="380" class="major-bone cat-drv" />
+            <text x="510" y="400" class="bone-category-lbl text-drv">HAMBATAN SUPIR</text>
+            <!-- Minor bones for Supir -->
+            <line x1="615" y1="325" x2="695" y2="325" class="minor-bone cat-drv" />
+            <text x="700" y="330" class="minor-bone-text">Supir tidak tahu rute alternatif (70%)</text>
+          </svg>
+        </div>
+
+        <div class="grid-3-cols rca-summary-grid animate-fade-in delay-2">
+          <div class="rca-summary-card com clickable-detail" data-title="Akar Masalah: Hambatan Komunikasi">
+            <div class="rca-card-head">
+              <span class="rca-badge">Dominan</span>
+              <h4>Hambatan Komunikasi</h4>
+            </div>
+            <p>100% Pedagang mengeluhkan ketiadaan info keterlambatan. Kontak supir mati pada jam krusial (01.00-04.00 WIB).</p>
+            <template class="detail-data">
+              <p><strong>Hambatan Komunikasi (Keluhan Terbesar):</strong></p>
+              <ul>
+                <li><strong>100% pedagang</strong> tidak pernah menerima informasi estimasi waktu tiba (ETA) atau kabar jika armada terlambat.</li>
+                <li><strong>50% pengiriman</strong> terkendala nomor telepon supir yang tidak dapat dihubungi saat dini hari (pukul 01.00-04.00 WIB).</li>
+                <li>Pedagang rata-rata baru mengetahui keterlambatan <strong>1,5 jam</strong> setelah jadwal kedatangan yang seharusnya.</li>
+              </ul>
+              <p>Hal ini memicu frustrasi tinggi dan menghalangi pedagang mengambil langkah antisipasi stok darurat.</p>
+            </template>
+          </div>
+          <div class="rca-summary-card ext clickable-detail" data-title="Akar Masalah: Hambatan Eksternal">
+            <div class="rca-card-head">
+              <span class="rca-badge warning">Eksternal</span>
+              <h4>Hambatan Eksternal</h4>
+            </div>
+            <p>Kemacetan lalu lintas dialami 90% armada, mengakibatkan kenaikan waktu tempuh logistik sebesar 125-200%.</p>
+            <template class="detail-data">
+              <p><strong>Hambatan Eksternal (Faktor Jalanan):</strong></p>
+              <ul>
+                <li><strong>Kemacetan lalu lintas (90%):</strong> Terjadi kepadatan di ruas Jalan Raya Sukodono pada pukul 02.00-04.00 WIB. Waktu tempuh dari tol Sidoarjo ke pasar melar dari 20 menit menjadi 45-60 menit (naik 125%-200%).</li>
+                <li><strong>Cuaca Ekstrem (30%):</strong> Hujan deras memperlambat kecepatan kendaraan logistik dan menghambat bongkar muat.</li>
+                <li><strong>Kebijakan Operasional:</strong> Adanya pembatasan tak tertulis untuk truk melintas memaksa supir memutar jalan sejauh 5-7 km.</li>
+              </ul>
+            </template>
+          </div>
+          <div class="rca-summary-card ops clickable-detail" data-title="Akar Masalah: Hambatan Operasional">
+            <div class="rca-card-head">
+              <span class="rca-badge danger">Operasional</span>
+              <h4>Hambatan Operasional</h4>
+            </div>
+            <p>Keterlambatan muat supplier (80%) menyumbang 30-45 menit delay awal. Armada tidak memiliki cadangan saat rusak (60%).</p>
+            <template class="detail-data">
+              <p><strong>Hambatan Operasional (Manajemen Hulu):</strong></p>
+              <ul>
+                <li><strong>Delay muatan di petani (80%):</strong> Pemanenan kubis di Malang/Batu sering terlambat, berujung pada keterlambatan muat awal selama 30-45 menit.</li>
+                <li><strong>Kerusakan armada (60%):</strong> Beberapa supir mengalami ban bocor atau mesin overheat di tol. Sayangnya, pihak logistik tidak memiliki kendaraan pengganti/cadangan yang standby.</li>
+                <li><strong>Supir tidak fleksibel (70%):</strong> Supir enggan menggunakan jalur tikus/navigasi maps dan tetap terjebak di rute macet yang sama.</li>
+              </ul>
+            </template>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 11: KESIMPULAN & SARAN -->
+    <section class="slide" id="slide-11" data-slide-index="11">
+      <div class="slide-content">
+        <div class="slide-header">
+          <div class="slide-number">11</div>
+          <h2 class="slide-title">Kesimpulan & Saran</h2>
+        </div>
+
+        <div class="grid-2-cols flex-grow">
+          <!-- Kesimpulan -->
+          <div class="glass-card-flat animate-child">
+            <div class="section-badge-title">KESIMPULAN PENELITIAN</div>
+            <ul class="conclusion-list">
+              <li>
+                <div class="list-marker">1</div>
+                <div class="list-text">Seluruh dimensi kualitas pelayanan SERVQUAL menunjukkan <strong>GAP NEGATIF</strong> dengan rata-rata kumulatif sebesar <strong>-1,01</strong>.</div>
+              </li>
+              <li>
+                <div class="list-marker">2</div>
+                <div class="list-text">Dimensi <strong>Reliability (-1,60)</strong> dan <strong>Responsiveness (-1,55)</strong> memiliki gap negatif terbesar dan menjadi prioritas utama perbaikan.</div>
+              </li>
+              <li>
+                <div class="list-marker">3</div>
+                <div class="list-text">Kinerja <strong>OTD aktual hanya 30%</strong> dengan rata-rata keterlambatan 47,8 menit, secara kuat memvalidasi persepsi buruk dari para pedagang.</div>
+              </li>
+              <li>
+                <div class="list-marker">4</div>
+                <div class="list-text">Akar penyebab utama keterlambatan adalah <strong>tiadanya notifikasi ETA (100%)</strong>, kemacetan lalu lintas (90%), serta delay pemuatan supplier (80%).</div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Saran -->
+          <div class="glass-card-flat animate-child">
+            <div class="section-badge-title">REKOMENDASI & SARAN</div>
+            
+            <!-- Saran Tabs Navigation -->
+            <div class="saran-tabs">
+              <button class="saran-tab active" data-target="saran-logistik">Pemasok & Logistik</button>
+              <button class="saran-tab" data-target="saran-pedagang">Pedagang Pasar</button>
+              <button class="saran-tab" data-target="saran-peneliti">Peneliti Selanjutnya</button>
+            </div>
+            
+            <!-- Saran Tab Content -->
+            <div class="saran-tab-content">
+              <div class="saran-pane active" id="saran-logistik">
+                <ul class="bullet-list-styled">
+                  <li class="clickable-detail" data-title="Saran Logistik: Sistem Notifikasi ETA">
+                    <strong>Sistem Notifikasi ETA:</strong> Menerapkan siaran otomatis via WhatsApp Broadcast jika armada terlambat dari buffer time.
+                    <template class="detail-data">
+                      <p><strong>1. Penerapan Sistem Notifikasi ETA:</strong></p>
+                      <p>Pemasok disarankan membuat grup broadcast WhatsApp atau menggunakan sistem pesan otomatis untuk mengabarkan posisi keberangkatan armada logistik dari Malang/Batu harian.</p>
+                      <p>Jika armada mendeteksi hambatan tol &gt; 15 menit dari buffer time, supir wajib mengabarkan estimasi jam kedatangan baru (ETA). Langkah murah ini memecahkan 100% isu ketiadaan informasi bagi pedagang.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Logistik: Penjadwalan Buffer Time">
+                    <strong>Penjadwalan Buffer Time:</strong> Memberikan toleransi waktu berangkat 45-60 menit lebih awal untuk mitigasi macet jalan.
+                    <template class="detail-data">
+                      <p><strong>2. Penjadwalan Buffer Time (Waktu Cadangan):</strong></p>
+                      <p>Untuk mengantisipasi lonjakan kepadatan lalu lintas di ruas tol Sidoarjo dan Jalan Raya Sukodono pada jam kritis dini hari, jadwal keberangkatan armada pengangkut dari kebun harus diajukan <strong>45 hingga 60 menit lebih cepat</strong>.</p>
+                      <p>Buffer time ini berfungsi meredam keterlambatan di jalan agar armada tetap dapat tiba di Pasar Sukodono sebelum pukul 05.00 WIB (awal jam operasional puncak pedagang).</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Logistik: Armada Cadangan & Perawatan">
+                    <strong>Armada Cadangan & Perawatan:</strong> Melakukan perawatan armada secara preventif mingguan serta menyediakan armada cadangan.
+                    <template class="detail-data">
+                      <p><strong>3. Perawatan Armada & Backup Standby:</strong></p>
+                      <p>Pihak penyedia jasa logistik harus menyusun jadwal servis rutin mingguan untuk memeriksa ban, radiator, dan kelistrikan mobil pikap pengangkut.</p>
+                      <p>Selain itu, logistik harus menyiapkan minimal satu unit mobil pikap cadangan yang standby di garasi, agar jika terjadi ban bocor/kerusakan mesin di tol, proses backup pemindahan kubis dapat berjalan cepat tanpa delay lama.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Logistik: Pelatihan Supir">
+                    <strong>Pelatihan Supir:</strong> Mengedukasi supir mengenai pemanfaatan GPS untuk mendeteksi rute alternatif dari kemacetan.
+                    <template class="detail-data">
+                      <p><strong>4. Edukasi Supir & Navigasi Digital:</strong></p>
+                      <p>Supir armada logistik diberikan pembekalan berkala mengenai pemanfaatan navigasi digital real-time (seperti Google Maps atau Waze).</p>
+                      <p>Supir dilatih mencari rute-rute tikus alternatif menuju Pasar Sukodono (misal memutar via Lingkar Timur Sidoarjo) saat terdeteksi indikasi macet parah di jalan tol/rute utama.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Logistik: Disiplin Waktu Panen/Muat">
+                    <strong>Disiplin Waktu Panen/Muat:</strong> Memajukan jadwal panen 30-45 menit lebih awal agar pemuatan selesai sesuai jadwal.
+                    <template class="detail-data">
+                      <p><strong>5. Optimasi Waktu Panen & Pemuatan Kebun:</strong></p>
+                      <p>Masalah keterlambatan 30-45 menit di tingkat pemuatan pertanian diselesaikan dengan memajukan jam operasional tebang/panen di sentra pertanian.</p>
+                      <p>Para kuli muat kebun harus sudah mulai menata sayur kubis ke atas pikap 30-45 menit lebih awal dari jadwal biasanya agar armada dapat meluncur ke jalan raya tepat waktu.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Logistik: Kontak Alternatif Dini Hari">
+                    <strong>Kontak Alternatif Dini Hari:</strong> Menyediakan nomor kontak darurat koordinator lapangan yang aktif pukul 01.00-04.00 WIB.
+                    <template class="detail-data">
+                      <p><strong>6. Kontak Backup Pengiriman Dini Hari:</strong></p>
+                      <p>Pihak logistik menyediakan nomor kontak koordinator pengiriman (sebagai penanggung jawab logistik) yang selalu aktif di jam kritis pengantaran barang (pukul 01.00 - 04.00 WIB).</p>
+                      <p>Nomor cadangan ini menjadi jembatan darurat bagi pedagang pasar jika nomor telepon supir mati karena kendala teknis/kehabisan baterai.</p>
+                    </template>
+                  </li>
+                </ul>
+              </div>
+              
+              <div class="saran-pane" id="saran-pedagang">
+                <ul class="bullet-list-styled">
+                  <li class="clickable-detail" data-title="Saran Pedagang: Bentuk Paguyuban Pedagang">
+                    <strong>Bentuk Paguyuban Pedagang:</strong> Memfasilitasi negosiasi kolektif dengan pemasok terkait penalti/kompensasi keterlambatan.
+                    <template class="detail-data">
+                      <p><strong>1. Pembentukan Paguyuban Pedagang Kubis:</strong></p>
+                      <p>Pedagang sayur kubis di Pasar Sukodono disarankan membentuk paguyuban/kelompok dagang kecil yang solid.</p>
+                      <p>Tujuannya adalah meningkatkan posisi tawar kolektif pedagang di hadapan pemasok logistik. Melalui paguyuban, mereka dapat menyusun kesepakatan tertulis terkait sanksi pemotongan harga (kompensasi) harian jika armada terlambat melampaui toleransi 15 menit.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Pedagang: Log Buku Keterlambatan">
+                    <strong>Log Buku Keterlambatan:</strong> Mendokumentasikan secara teratur jam kedatangan barang untuk bahan evaluasi bersama.
+                    <template class="detail-data">
+                      <p><strong>2. Pencatatan Log Buku Keterlambatan:</strong></p>
+                      <p>Pedagang secara disiplin mencatat jam kedatangan rill armada kubis harian ke dalam lembar catatan (logbook) sederhana.</p>
+                      <p>Data logbook keterlambatan ini berfungsi sebagai bukti objektif, terukur, dan akuntabel ketika melakukan pertemuan evaluasi rutin bulanan bersama pihak manajemen logistik pemasok.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Pedagang: Diversifikasi Mitra Pemasok">
+                    <strong>Diversifikasi Mitra Pemasok:</strong> Memiliki cadangan pemasok kubis di wilayah sekitar untuk mengamankan stok darurat.
+                    <template class="detail-data">
+                      <p><strong>3. Diversifikasi Pemasok (Backup Supplier):</strong></p>
+                      <p>Pedagang disarankan tidak bergantung 100% pada satu pemasok logistik saja. Pedagang sebaiknya menjalin hubungan kemitraan cadangan dengan supplier kubis lain dari wilayah dekat (seperti Pandaan/Mojokerto).</p>
+                      <p>Diversifikasi ini mengamankan pasokan darurat untuk menjaga kelangsungan lapak saat armada pengiriman utama mengalami kendala berat di jalan.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Pedagang: Manajemen Safety Stock">
+                    <strong>Manajemen Safety Stock:</strong> Menyediakan stok pengaman minimal (10-15%) dari sayur kubis untuk antisipasi keterlambatan.
+                    <template class="detail-data">
+                      <p><strong>4. Manajemen Safety Stock (Stok Pengaman):</strong></p>
+                      <p>Pedagang disarankan mengalokasikan sekitar <strong>10% hingga 15%</strong> dari volume penjualan harian mereka sebagai stok pengaman dari sisa kubis segar hari sebelumnya.</p>
+                      <p>Stok pengaman ini dipajang di lapak saat awal jam operasional pasar pagi (pukul 04.00-05.00 WIB) untuk mengamankan pembeli subuh jika armada pengiriman hari itu mengalami delay.</p>
+                    </template>
+                  </li>
+                </ul>
+              </div>
+              
+              <div class="saran-pane" id="saran-peneliti">
+                <ul class="bullet-list-styled">
+                  <li class="clickable-detail" data-title="Saran Peneliti: Perluasan Variabel & Komoditas">
+                    <strong>Perluasan Variabel & Komoditas:</strong> Menambahkan komoditas sayur perishable lainnya (seperti bayam, sawi, kangkung) untuk diteliti.
+                    <template class="detail-data">
+                      <p><strong>1. Perluasan Komoditas Perishable Lain:</strong></p>
+                      <p>Penelitian selanjutnya disarankan memperluas ruang lingkup riset pada komoditas hortikultura perishable lainnya yang memiliki sensitivitas waktu lebih tinggi dibanding kubis, seperti bayam, kangkung, sawi, atau jamur segar.</p>
+                      <p>Riset komoditas lain ini akan memperkaya khazanah keilmuan logistik pangan perishable terkait pola gap kualitas pengirimannya.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Peneliti: Perluasan Responden & Lokasi">
+                    <strong>Perluasan Responden & Lokasi:</strong> Melibatkan pasar tradisional lain di Sidoarjo (Pasar Larangan, Porong, Waru) untuk generalisasi.
+                    <template class="detail-data">
+                      <p><strong>2. Perluasan Lokasi & Cakupan Pasar:</strong></p>
+                      <p>Disarankan memperbanyak sampel responden dengan meneliti beberapa pasar tradisional regional lain di Kabupaten Sidoarjo (seperti Pasar Larangan, Pasar Porong, dan Pasar Krian/Waru).</p>
+                      <p>Langkah ini bertujuan meningkatkan derajat generalisasi hasil temuan riset logistik distribusi pangan di tingkat kabupaten.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Peneliti: Analisis Kuantitatif Mendalam">
+                    <strong>Analisis Kuantitatif Mendalam:</strong> Menggunakan analisis regresi atau SEM untuk menguji hubungan variabel secara statistik.
+                    <template class="detail-data">
+                      <p><strong>3. Uji Kuantitatif Statistik Mendalam:</strong></p>
+                      <p>Peneliti selanjutnya disarankan menggunakan metode analisis kuantitatif lanjut, seperti analisis regresi linear berganda atau SEM (Structural Equation Modeling).</p>
+                      <p>Uji statistik ini berguna untuk mengukur kontribusi pengaruh parsial maupun simultan dari kelima dimensi SERVQUAL secara signifikan terhadap tingkat kepuasan pedagang pasar tradisional.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Peneliti: GPS Tracking Realtime">
+                    <strong>GPS Tracking Realtime:</strong> Mengintegrasikan sistem pelacak GPS langsung untuk menghitung OTD secara presisi digital.
+                    <template class="detail-data">
+                      <p><strong>4. Integrasi Teknologi Pelacakan (GPS):</strong></p>
+                      <p>Riset berikutnya disarankan memasang unit pelacak GPS (real-time GPS Tracker) pada armada logistik pengirim.</p>
+                      <p>Dengan integrasi GPS, data OTD, lead time transit, kecepatan kendaraan, dan hambatan kemacetan dapat dihitung dan dipetakan secara presisi digital berbasis data spasial (GIS) harian.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Peneliti: Analisis Kerugian Finansial">
+                    <strong>Analisis Kerugian Finansial:</strong> Menghitung secara kuantitatif dampak finansial akibat susut bobot kubis karena delay.
+                    <template class="detail-data">
+                      <p><strong>5. Analisis Dampak Finansial Kuantitatif:</strong></p>
+                      <p>Mengintegrasikan perhitungan finansial kerugian ekonomi pedagang. Peneliti selanjutnya disarankan menghitung konversi susut bobot kubis (gram/kg) akibat panas di bak mobil ke dalam nominal rupiah kerugian harian pedagang.</p>
+                      <p>Data kuantitatif rupiah ini akan menjadi dasar argumen komersial yang kuat bagi pedagang saat menuntut perbaikan layanan pemasok.</p>
+                    </template>
+                  </li>
+                  <li class="clickable-detail" data-title="Saran Peneliti: Penelitian Tindakan (Action Research)">
+                    <strong>Penelitian Tindakan (Action Research):</strong> Mengimplementasikan salah satu rekomendasi lalu mengukur perubahan gap sebelum-sesudah.
+                    <template class="detail-data">
+                      <p><strong>6. Penelitian Tindakan (Action Research):</strong></p>
+                      <p>Riset selanjutnya disarankan berkolaborasi langsung dengan pemasok untuk menerapkan salah satu usulan perbaikan (seperti sistem notifikasi WhatsApp Broadcast).</p>
+                      <p>Kemudian, lakukan pengukuran gap kuesioner ulang pasca penerapan (uji pre-post) untuk membuktikan secara empiris efektivitas intervensi tersebut di lapangan.</p>
+                    </template>
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SLIDE 12: TERIMA KASIH (CLOSING) -->
+    <section class="slide" id="slide-12" data-slide-index="12">
+      <div class="slide-content cover-slide closing-slide">
+        
+        <div class="quote-container animate-fade-in">
+          <p class="quote-text">
+            “Ketepatan waktu adalah cermin keandalan sistem logistik – ketika waktu tidak dihargai, kesegaran dan kepercayaan yang pertama kali layu.”
+          </p>
+        </div>
+
+        <h2 class="closing-thanks animate-scale-up">TERIMA KASIH</h2>
+        
+        <div class="examiners-grid animate-fade-in delay-2">
+          <!-- Tim Pembimbing -->
+          <div class="examiner-card">
+            <span class="ex-role">Dosen Pembimbing:</span>
+            <div class="ex-names">
+              <span>Prof. Dr. Ir. Julianus Hutabarat, MSIE.</span>
+              <span>Salsa Fadilah Firdaus, A.Md., Pjk., S.Sos., M.Sos., C.PR., CICor.</span>
+            </div>
+          </div>
+
+          <!-- Tim Penguji -->
+          <div class="examiner-card">
+            <span class="ex-role">Dosen Penguji:</span>
+            <div class="ex-names">
+              <span>Dosen Teknik Logistik</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="closing-footer animate-slide-up">
+          <p class="closing-seminar">Seminar Hasil Tugas Akhir &bull; Program Studi Teknik Logistik</p>
+          <p class="closing-campus">Institut Teknologi Insan Cendekia Mandiri Sidoarjo, 2026</p>
+        </div>
+      </div>
+    </section>
+
+  </div> <!-- End Presentation Container -->
+
+  <!-- Floating Navigation Controls -->
+  <div class="nav-controls">
+    <button class="nav-btn" id="prevBtn" aria-label="Slide Sebelumnya">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M15 19l-7-7 7-7"/></svg>
+    </button>
+    <div class="slide-indicator" id="slideIndicator">01 / 12</div>
+    <button class="nav-btn" id="nextBtn" aria-label="Slide Selanjutnya">
+      <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg>
+    </button>
+  </div>
+
+  <!-- Toggle Sidebar Navigation Button -->
+  <button class="menu-toggle" id="menuToggle" aria-label="Buka Menu Slide">
+    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+  </button>
+
+  <!-- Sidebar Navigation Drawer -->
+  <div class="sidebar" id="sidebar">
+    <div class="sidebar-header">
+      <h3>Daftar Slide</h3>
+      <button class="close-sidebar" id="closeSidebar">&times;</button>
+    </div>
+    <ul class="sidebar-list" id="sidebarList">
+      <li data-target="1" class="active"><span>01</span> Cover</li>
+      <li data-target="2"><span>02</span> Latar Belakang Masalah</li>
+      <li data-target="3"><span>03</span> Rumusan Masalah & Tujuan</li>
+      <li data-target="4"><span>04</span> Landasan Teori</li>
+      <li data-target="5"><span>05</span> Metodologi Penelitian</li>
+      <li data-target="6"><span>06</span> Karakteristik & Uji</li>
+      <li data-target="7"><span>07</span> Perbandingan Skor E vs P</li>
+      <li data-target="8"><span>08</span> Gap Per Dimensi</li>
+      <li data-target="9"><span>09</span> Validasi Data OTD</li>
+      <li data-target="10"><span>10</span> Akar Penyebab (RCA)</li>
+      <li data-target="11"><span>11</span> Kesimpulan & Saran</li>
+      <li data-target="12"><span>12</span> Terima Kasih</li>
+    </ul>
+  </div>
+
+  
+  <!-- Modal Container for Details -->
+  <div id="detailsModal" class="modal-overlay">
+    <div class="modal-content">
+      <button class="modal-close" id="modalCloseBtn" aria-label="Tutup Detail">&times;</button>
+      <div class="modal-header">
+        <span class="modal-badge" id="modalBadge">DETAIL PENELITIAN</span>
+        <h3 id="modalTitle">Judul Detail</h3>
+      </div>
+      <div class="modal-body" id="modalBody">
+        <!-- Konten detail diisi dinamis oleh JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom JS -->
+  <script src="script.js"></script>
+</body>
+</html>
